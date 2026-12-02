@@ -305,9 +305,9 @@ else:
     print("No failure predicted within 7 days.")
 
 import pickle
-filename="finalized_model_SFP_DecisionTree.sav"
+filename="final_sensor_fault_model.sav"
 pickle.dump(grid,open(filename,'wb'))
-loaded_model=pickle.load(open("finalized_model_SFP_DecisionTree.sav",'rb'))
+loaded_model=pickle.load(open("final_sensor_fault_model.sav",'rb'))
 result=loaded_model.predict([[94847,57.05,10.61,22.27,49.0]])  
 result
     
